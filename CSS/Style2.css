@@ -1,0 +1,76 @@
+.FirstSection{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    border: 1px solid #133e87; 
+    border-radius: 8px;
+    margin-bottom:20px;
+}
+#marieImage{
+    margin-bottom:10px;
+    border-radius:20px;
+ }
+ body{
+  
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:10px;
+    background: linear-gradient(to right, #E1BEE7, #BBDEFB); 
+
+}
+ header{
+    border:2px solid;
+    padding:10px;
+    border-radius:8px;
+    background-color:#133e87;
+    
+
+}
+nav ul {
+    list-style-type: none;
+    display:flex;
+    justify-content:center;
+    padding:0;  
+}
+nav ul li a{
+    text-decoration:none;
+    margin:10px;
+    font-family:Garamond;
+    color:white;
+    font-weight:bold;
+    font-size:1.1em;
+
+}
+nav ul li a:hover{
+    color:#0f74da;
+}
+footer{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    
+    background-color: #1a4a9f;
+    color:white;
+    padding: 20px;
+    margin-top: 20px;
+}
+footer p{
+   
+   margin:5px;
+   font-size:0.9em;
+}
+#YV:link{
+    
+    font-weight:bold;
+
+}
+
+#YV:hover{
+    text-decoration:none;
+    outline:1px solid #1a4a9f;
+}
+
+
+
